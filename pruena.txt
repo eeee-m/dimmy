@@ -1,0 +1,6 @@
+@echo off
+
+start https://youtu.be/dQw4w9WgXcQ?si=9U8ZlSOJLpENN9iJ
+start https://tenor.com/es-419/view/rat-spinning-3d-model-optimized-gif-26726412
+https://youtu.be/dQw4w9WgXcQ?si=zbZcINX3BHcgadbH
+https://youtu.be/aQUlA8Hcv4s?si=SHAH4FcqPhA-SIpX
